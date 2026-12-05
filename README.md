@@ -93,8 +93,13 @@ Me chamo Ryan Lucas Fernandes Pinheiro, tenho 18 anos e sou natural de Minas Ger
 <br/>
 
 ### Estatísticas
-[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=RyanLucks&theme=transparent)](https://github.com/stats-organization/github-stats-extended)
-
+[![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=RyanLucks&theme=transparent)]
+<img
+  align="left"
+  alt="GitHub Stats"
+  height="200"
+  style="padding-right: 10px"
+  src="https://github.com/stats-organization/github-stats-extended"
 
 
 
