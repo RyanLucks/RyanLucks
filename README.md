@@ -9,8 +9,9 @@
 Me chamo Ryan Lucas Fernandes Pinheiro, tenho 18 anos e sou natural de Minas Gerais. Sou desenvolvedor de sistemas, com formação técnica em Desenvolvimento de Sistemas pelo SENAI-CTTI MG. Tenho interesse em desenvolvimento de software, especialmente na construção de aplicações web, sistemas backend, APIs e soluções que resolvam problemas reais. Gosto de aprender novas tecnologias, explorar diferentes áreas da programação e transformar ideias em projetos funcionais. Atualmente, direciono meus estudos e projetos para o desenvolvimento backend, bancos de dados e aplicações web.
 
 <p align="left">
-  <a href="https://github.com/SEU_USUARIO"><img src="https://img.shields.io/badge/GitHub-SEU_USUARIO-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/RyanLucks"><img src="https://img.shields.io/badge/GitHub-RyanLucks-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  
+  <a href="[Ryan Lucas](https://www.linkedin.com/in/ryan-lucas-fernandes-pinheiro-16b37034b/)"><img src="https://img.shields.io/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
     
 
