@@ -10,7 +10,8 @@ Me chamo Ryan Lucas Fernandes Pinheiro, tenho 18 anos e sou natural de Minas Ger
 
 <p align="left">
   <a href="https://github.com/RyanLucks"><img src="https://img.shields.io/badge/GitHub-RyanLucks-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  
+</p>
+
 <a href="https://www.linkedin.com/in/ryan-lucas-fernandes-pinheiro-16b37034b">
   <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-Perfil-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white" alt="LinkedIn">
 </a>
